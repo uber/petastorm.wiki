@@ -6,4 +6,4 @@ Useful links:
 * [API Doc](http://petastorm.rtfd.io/)
 * [Release Notes](/uber/petastorm/releases)
 * [Eng Blog (TBA)]()
-* [Maintainer Notes (TBD)]()
+* [Developer Notes](/uber/petastorm/blob/master/docs/development.md)
